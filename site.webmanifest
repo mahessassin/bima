@@ -1,0 +1,14 @@
+{
+  "name": "Alih Aksara Bima",
+  "short_name": "Aksara Bima",
+  "description": "Alih aksara Latin ke aksara Bima (aksara Mbojo, ditulis dengan kode Unicode Bugis/Lontara) dan sebaliknya.",
+  "lang": "id",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f9fb",
+  "theme_color": "#1f5f8b",
+  "icons": [
+    { "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

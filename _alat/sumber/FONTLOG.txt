@@ -1,0 +1,32 @@
+FONTLOG untuk font BimaBaruFamily 
+
+Berkas ini menyediakan informasi rinci mengenai perangkat lunak font BimaBaruFamily.
+Informasi ini harus didistribusikan bersama berkas font BimaBaruFamily maupun karya turunannya.
+
+Informasi Dasar
+
+BimaBaruFamily merupakan font berbasis ANSI yang mendukung bahasa-bahasa Nusantara dengan menggunakan slot Unicode Latin untuk ditempati glif aksara daerah.
+
+Dokumentasi dapat Anda temukan di:
+instagram.com/writingtradition.id
+bit.ly/Font_MenulisTradisi
+
+Untuk berkontribusi dalam proyek ini sila hubungi
+ridwanmaul768@gmail.com
+writingtradition.id@gmail.com
+
+Changelog
+
+24 Jan 2023 (Ridwan Maulana)BimaBaruFamily versi 1.0.4
+- Rilis ulang dalam lisensi Open Font
+
+Mengetahui,
+
+Bila Anda membuat modifikasi atas berkas font ini, tambahkanlah nama Anda (N), surel (E), Website (jika ada) (W), dan deskripsi (D). Daftar ini disusun berdasarkan alfabet.
+
+N: Ridwan Maulana
+E: ridwanmaul768@gmail.com
+W: writingtradition.blogspot.com
+D: Pencipta & pendesain glif awal
+
+Writing Tradition Project adalah proyek penyediaan font aksara-aksara Nusantara yang masih minim pengembangan. 

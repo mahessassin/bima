@@ -1,0 +1,56 @@
+FONTLOG untuk font BimaBaruFamily 
+
+Berkas ini menyediakan informasi rinci mengenai perangkat lunak font BimaBaruFamily.
+Informasi ini harus didistribusikan bersama berkas font BimaBaruFamily maupun karya turunannya.
+
+Informasi Dasar
+
+BimaBaruFamily merupakan font berbasis ANSI yang mendukung bahasa-bahasa Nusantara dengan menggunakan slot Unicode Latin untuk ditempati glif aksara daerah.
+
+Dokumentasi dapat Anda temukan di:
+instagram.com/writingtradition.id
+bit.ly/Font_MenulisTradisi
+
+Untuk berkontribusi dalam proyek ini sila hubungi
+ridwanmaul768@gmail.com
+writingtradition.id@gmail.com
+
+Changelog
+
+24 Jan 2023 (Ridwan Maulana)BimaBaruFamily versi 1.0.4
+- Rilis ulang dalam lisensi Open Font
+
+Mengetahui,
+
+Bila Anda membuat modifikasi atas berkas font ini, tambahkanlah nama Anda (N), surel (E), Website (jika ada) (W), dan deskripsi (D). Daftar ini disusun berdasarkan alfabet.
+
+N: Ridwan Maulana
+E: ridwanmaul768@gmail.com
+W: writingtradition.blogspot.com
+D: Pencipta & pendesain glif awal
+
+Writing Tradition Project adalah proyek penyediaan font aksara-aksara Nusantara yang masih minim pengembangan.
+
+
+Catatan Versi Modifikasi: Sangaji Kai
+
+Sangaji Kai adalah Versi Modifikasi dari BimaBaruFamily (bimabaru-Regular 1.0.4) di atas,
+dibuat untuk situs https://aksara.terus.in/bima/. Versi ini memakai nama lain agar tidak
+tertukar dengan font asli.
+
+26 Des 2026 (Mahesa Muhammad Elba) Sangaji Kai versi 1.0
+- Glif dipindah dari slot huruf Latin ke kode Unicode Bugis (Lontara) U+1A00–U+1A1F
+  (aksara Bima belum ada di Unicode; usulan L2/23-070 menambahkannya ke blok Bugis)
+- nta, fa, dan tanda pemati memakai kode Bugis yang tidak dipakai Bima: U+1A03, U+1A0B, U+1A1B
+- Tanda ulang memakai U+A9CF (pangrangkep)
+- 'ba, 'da, dan ragam ka, la, fa, ba, pemati, titik, akhiran, dan tanda ulang memakai pemilih
+  variasi U+FE00–U+FE01 (cmap format 14)
+- Tanda dobel (q, v) tidak dimasukkan karena tidak punya padanan Bugis
+- Slot huruf Latin dan fitur frac/clig font asli dibuang
+- Ditambah jangkar GPOS (mark-to-base) agar tanda i, u, dan pemati tepat di tengah huruf
+- Ditambah lingkaran putus-putus (U+25CC)
+- Skala em diubah dari 2048 ke 1000
+
+N: Mahesa Muhammad Elba
+W: https://aksara.terus.in/bima/
+D: Pengodean Unicode Bugis dan penempatan tanda vokal (Sangaji Kai)

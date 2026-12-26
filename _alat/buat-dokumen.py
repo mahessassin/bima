@@ -28,7 +28,7 @@ rep('content="#1b1513" media="(prefers-color-scheme: dark)"', 'content="#0e161d"
 rep('<link rel="preload" href="../fonts/NotoSansKawi-VF.woff2" as="font" type="font/woff2" crossorigin>',
     '<link rel="preload" href="../fonts/SangajiKai-Regular.woff2" as="font" type="font/woff2" crossorigin>')
 rep("@font-face{font-family:'Aksara Kawi';src:url('../fonts/NotoSansKawi-VF.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+20,U+A0,U+200B-200D,U+25CC,U+11F00-11F5F}",
-    "@font-face{font-family:'Aksara Bima';src:url('../fonts/SangajiKai-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+20,U+A0,U+200B-200D,U+25CC,U+1A00-1A1B,U+1A1E-1A1F}")
+    "@font-face{font-family:'Aksara Bima';src:url('../fonts/SangajiKai-Regular.woff2') format('woff2');font-weight:400 700;font-display:swap;size-adjust:150%;unicode-range:U+20,U+A0,U+200B-200D,U+25CC,U+1A00-1A1B,U+1A1E-1A1F,U+A9CF,U+FE00-FE01}")
 # Palet biru Teluk Bima dari halaman alih aksara Bima
 for a, b in [('--hero:light-dark(#ece4dc,#1b1513);--g1:light-dark(#cfa48a,#7d5444);', '--hero:light-dark(#e6eef3,#0e161d);--g1:light-dark(#9fbdd0,#2f5068);'),
              ('--aksen:light-dark(#a24e2a,#eaa27c);--aksen-ink:light-dark(#ffffff,#1d110c);', '--aksen:light-dark(#1f5f8b,#8fc3ea);--aksen-ink:light-dark(#ffffff,#08131c);'),

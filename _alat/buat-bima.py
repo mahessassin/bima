@@ -6,6 +6,7 @@ SUMBER = os.path.join(os.path.dirname(__file__), '..', '..', 'alih-aksara-jawa',
 TUJUAN = os.path.join(os.path.dirname(__file__), '..', 'index.html')
 MESIN = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'transliterasi.js'))
 s = open(SUMBER).read()
+s = re.sub(r'((?:fonts/[\w.-]+\.woff2|transliterasi\.js))\?v=[0-9a-f]+', r'\1', s)   # buang penanda versi halaman Jawa (versi.py menambahkan milik sendiri)
 # Buang bagian khusus Jawa (pangrangkep, tanda hiasan) yang ditandai JAWA-SAJA
 s = re.sub(r'(?m)^[ \t]*(?:<!-- JAWA-SAJA -->.*?<!-- /JAWA-SAJA -->|/\* JAWA-SAJA \*/.*?/\* /JAWA-SAJA \*/)\n|<!-- JAWA-SAJA -->.*?<!-- /JAWA-SAJA -->|/\* JAWA-SAJA \*/.*?/\* /JAWA-SAJA \*/', '', s, flags=re.S)
 
@@ -360,7 +361,7 @@ for i, (q, _, h) in enumerate(FAQ):
     </details>''')
 lama_pembuat = re.search(r'    <details>\n      <summary><h3>Siapa yang membuat alih aksara Jawa ini\?</h3></summary>.*?</details>', s, re.S).group(0)
 baru_pembuat = lama_pembuat.replace('Siapa yang membuat alih aksara Jawa ini?', PEMBUAT_TANYA).replace(
-    'yang juga membuat <a href="../sunda/">alih aksara Sunda</a> dan font',
+    'yang juga membuat alat alih aksara dan font untuk aksara Nusantara lain di',
     'yang juga membuat alih aksara <a href="../sunda/">Sunda</a>, <a href="../jawa/">Jawa</a>, <a href="../kawi/">Kawi</a>, <a href="../bali/">Bali</a>, <a href="../batak/">Batak</a>, <a href="../rejang/">Rejang</a>, <a href="../lontara/">Lontara</a>, <a href="../burung/">Burung</a>, <a href="../jawi/">Jawi</a>, <a href="../minang/">Minangkabau</a>, <a href="../pallawa/">Pallawa</a>, dan <a href="../incung/">Incung</a>, serta font')
 assert baru_pembuat != lama_pembuat
 TANYA_HTML = f'''<section class="tanya" id="tanya"><div class="wrap">
@@ -451,6 +452,12 @@ rep('h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}',
     'h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}\nh3 .aks{flex-shrink:0}\n@media (max-width:640px){h3:has(small){flex-wrap:wrap;row-gap:4px}h3 small{flex-basis:100%;margin-left:0}}')
 s = motif.pasang(s, 'bima', '#18242e')
 rep('.lead{', '.lead a{color:var(--aksen)}\n.lead{')
+# Kalimat pembuat diseragamkan: tidak mendaftar aksara satu per satu agar tidak usang setiap ada aksara baru
+def _seragam_pembuat(s):
+    import re as _re
+    return _re.sub(r'yang juga membuat .*?\.(?=[\s"<])', lambda m: ('yang juga membuat alat alih aksara dan font untuk aksara Nusantara lain di <a href="/">aksara.terus.in</a>.' if '<' in m.group(0) else 'yang juga membuat alat alih aksara dan font untuk aksara Nusantara lain di aksara.terus.in.'), s)
+
+s = _seragam_pembuat(s)
 open(TUJUAN, 'w').write(s)
 import versi
 versi.pasang()

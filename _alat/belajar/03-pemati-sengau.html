@@ -1,0 +1,63 @@
+slug: pemati-sengau
+nama: Tanda pemati dan huruf sengau
+label: mpu
+nama_panjang: Tanda pemati dan huruf sengau aksara Bima: mpa, nta, nca, mba, nda, ngga
+judul: Tanda Pemati dan Huruf Sengau Aksara Bima: Mpa, Nta, Nca, Mba, Nda, Ngga
+deskripsi: Pelajaran 3 belajar aksara Bima: tanda pemati untuk konsonan mati, huruf sengau mpa, nta, nca, serta mb, nd, ngg yang ditulis dengan huruf ba, da, ga, contoh nama tempat di Bima dan Dompu, dan latihan interaktif. Gratis.
+ajarkan: Tanda pemati dan huruf sengau aksara Bima
+ringkas: Tanda pemati untuk konsonan mati, dan huruf untuk bunyi sengau <i>mp, nt, nc</i> serta <i>mb, nd, ngg</i>.
+h1: Tanda pemati dan huruf sengau
+lead: Konsonan tanpa vokal ditulis dengan <b>tanda pemati</b>. Untuk bunyi sengau berpasangan seperti <i>mp</i> dalam <i>Dompu</i>, aksara Bima punya <b>huruf sengau</b>.
+=== isi
+  <section>
+    <h2>Tanda pemati</h2>
+    <p>Konsonan yang tidak diikuti vokal ditulis dengan hurufnya, lalu diberi <b>tanda pemati</b> <span class="aks" data-aks="k"></span>. Bahasa Bima hampir selalu bersuku kata terbuka, jadi tanda ini terutama muncul pada kata serapan.</p>
+    <div class="kata-baris">
+      <span class="kata" data-w="selamat" data-sorot="&#x1A1B;"><i>selamat</i></span>
+      <span class="kata" data-w="kasih" data-sorot="&#x1A1B;"><i>kasih</i></span>
+      <span class="kata" data-w="Islam" data-sorot="&#x1A1B;"><i>Islam</i></span>
+    </div>
+    <div class="catatan"><p><b>Asal tanda pemati.</b> Menurut Jonker (1896), tanda pemati Bima berasal dari tanda pepet aksara Bugis. Karena itu situs ini menuliskannya dengan kode tanda pepet Bugis.</p></div>
+  </section>
+
+  <section>
+    <h2>Huruf sengau</h2>
+    <p>Bahasa Bima punya banyak bunyi sengau yang langsung diikuti konsonan, seperti dalam <i>Mbojo</i> dan <i>Dompu</i>.</p>
+    <table class="banding">
+      <thead><tr><th>Bunyi</th><th>Aksara</th><th>Ditulis dengan</th></tr></thead>
+      <tbody>
+        <tr><td><i>mpa</i></td><td class="aks" data-aks="mpa"></td><td>huruf sendiri <b>mpa</b></td></tr>
+        <tr><td><i>nta</i></td><td class="aks" data-aks="nta"></td><td>huruf sendiri <b>nta</b></td></tr>
+        <tr><td><i>nca</i></td><td class="aks" data-aks="nca"></td><td>huruf sendiri <b>nca</b></td></tr>
+        <tr><td><i>mba</i></td><td class="aks" data-aks="mba"></td><td>huruf <i>ba</i> biasa, dibaca <i>mba</i></td></tr>
+        <tr><td><i>nda</i></td><td class="aks" data-aks="nda"></td><td>huruf <i>da</i> biasa, dibaca <i>nda</i></td></tr>
+        <tr><td><i>ngga</i></td><td class="aks" data-aks="ngga"></td><td>huruf <i>ga</i> biasa, dibaca <i>ngga</i></td></tr>
+      </tbody>
+    </table>
+    <div class="kata-baris">
+      <span class="kata" data-w="Dompu"><i>Dompu</i></span>
+      <span class="kata" data-w="Monta"><i>Monta</i></span>
+      <span class="kata" data-w="Rimpu"><i>Rimpu</i><small>busana adat</small></span>
+      <span class="kata" data-w="Mbojo"><i>Mbojo</i><small>Bima</small></span>
+      <span class="kata" data-w="Nggahi"><i>Nggahi</i><small>bahasa, kata</small></span>
+    </div>
+    <div class="catatan"><p><b>Baca dari konteks.</b> Karena <i>mb, nd, ngg</i> ditulis dengan huruf <i>ba, da, ga</i> biasa, pembaca menebak dari konteks: <span class="aks" data-aks="Mbojo"></span> bisa juga terbaca <i>bojo</i>.</p></div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>1 · Baca katanya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>2 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Coba sendiri.</b> Tulis <i>Dompu</i> atau <i>Monta</i> di alat dan lihat huruf sengaunya.</p>
+      <a class="tombol" href="../../?teks=Dompu#alat">Coba di alat →</a>
+    </div>
+  </section>
+=== skrip
+  const KATA = ['selamat', 'kasih', 'Islam', 'Dompu', 'Monta', ['Rimpu', 'busana adat'], ['Mbojo', 'Bima'], ['Nggahi', 'bahasa'], ['Tembe', 'sarung'], ['Lengge', 'lumbung'], 'Sape', 'Wawo'];
+  const ubah = kit.ubahPola(/mp|nt|nc/, ['mp', 'nt', 'nc', 'p', 't', 'c', 'm', 'n'], kit.ubahVokal(['a', 'i', 'u', 'e', 'o']));
+  kit.kata(document.getElementById('baca'), KATA, { ubah });
+  kit.kata(document.getElementById('tulis'), KATA, { mode: 'tulis', ubah });

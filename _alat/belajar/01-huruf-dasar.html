@@ -1,0 +1,71 @@
+slug: huruf-dasar
+nama: Huruf dasar
+label: ka ga nga
+nama_panjang: Huruf dasar: 20 huruf aksara Bima yang berbunyi a
+judul: Huruf Dasar Aksara Bima: dari Ka Ga Nga sampai Ha
+deskripsi: Pelajaran 1 belajar aksara Bima: 20 huruf dasar dari ka ga nga sampai ha dan huruf a, contoh kata, dan latihan interaktif. Gratis.
+ajarkan: Huruf dasar aksara Bima
+ringkas: 20 huruf dasar yang masing-masing berbunyi <i>a</i>. Di sini kamu langsung membaca kata.
+h1: Huruf dasar
+lead: Setiap huruf dasar aksara Bima sudah berbunyi lengkap dengan vokal <i>a</i>: <span class="aks" data-aks="ma"></span> dibaca <i>ma</i>, bukan <i>m</i>. Bentuknya berkerabat dengan aksara Lontara, tetapi beberapa huruf berbeda.
+=== isi
+  <section>
+    <h2>20 huruf dasar</h2>
+    <p>Urutannya mengikuti tabel huruf di alat, yang sama dengan urutan aksara Lontara: <i>ka ga nga</i>, <i>pa ba ma</i>, <i>ta da na</i>, dan seterusnya.</p>
+    <div class="ngalagena">
+      <div class="ng"><span class="aks" data-aks="ka"></span><b>ka</b></div>
+      <div class="ng"><span class="aks" data-aks="ga"></span><b>ga</b></div>
+      <div class="ng"><span class="aks" data-aks="nga"></span><b>nga</b></div>
+      <div class="ng"><span class="aks" data-aks="pa"></span><b>pa</b></div>
+      <div class="ng"><span class="aks" data-aks="ba"></span><b>ba</b></div>
+      <div class="ng"><span class="aks" data-aks="ma"></span><b>ma</b></div>
+      <div class="ng"><span class="aks" data-aks="ta"></span><b>ta</b></div>
+      <div class="ng"><span class="aks" data-aks="da"></span><b>da</b></div>
+      <div class="ng"><span class="aks" data-aks="na"></span><b>na</b></div>
+      <div class="ng"><span class="aks" data-aks="fa"></span><b>fa</b></div>
+      <div class="ng"><span class="aks" data-aks="ca"></span><b>ca</b></div>
+      <div class="ng"><span class="aks" data-aks="ja"></span><b>ja</b></div>
+      <div class="ng"><span class="aks" data-aks="nya"></span><b>nya</b></div>
+      <div class="ng"><span class="aks" data-aks="ya"></span><b>ya</b></div>
+      <div class="ng"><span class="aks" data-aks="ra"></span><b>ra</b></div>
+      <div class="ng"><span class="aks" data-aks="la"></span><b>la</b></div>
+      <div class="ng"><span class="aks" data-aks="wa"></span><b>wa</b></div>
+      <div class="ng"><span class="aks" data-aks="sa"></span><b>sa</b></div>
+      <div class="ng"><span class="aks" data-aks="ha"></span><b>ha</b></div>
+      <div class="ng"><span class="aks" data-aks="a"></span><b>a</b></div>
+    </div>
+    <div class="catatan"><p><b>Huruf fa dan huruf a.</b> Aksara Bima punya huruf <i>fa</i> <span class="aks" data-aks="fa"></span> yang tidak ada di Lontara. Huruf <i>a</i> <span class="aks" data-aks="a"></span> dipakai untuk suku kata yang tidak diawali konsonan; cara memakainya dengan tanda vokal dibahas di Pelajaran 2.</p></div>
+  </section>
+
+  <section>
+    <h2>Membaca kata pertama</h2>
+    <p>Karena setiap huruf sudah berbunyi <i>a</i>, kata seperti ini cukup dibaca huruf demi huruf:</p>
+    <div class="kata-baris">
+      <span class="kata" data-w="mata"><i>mata</i></span>
+      <span class="kata" data-w="nama"><i>nama</i></span>
+      <span class="kata" data-w="sawa"><i>sawa</i></span>
+      <span class="kata" data-w="lada"><i>lada</i></span>
+      <span class="kata" data-w="raja"><i>raja</i></span>
+      <span class="kata" data-w="kata"><i>kata</i></span>
+    </div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="kenal"><div class="latihan-kepala"><h3>1 · Huruf apa ini?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="cari"><div class="latihan-kepala"><h3>2 · Temukan hurufnya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>3 · Baca katanya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Coba sendiri.</b> Tulis kata yang semua vokalnya <i>a</i>, misalnya <i>nama saya</i>, lalu lihat uraian tiap hurufnya di alat.</p>
+      <a class="tombol" href="../../?teks=nama%20saya#alat">Coba di alat →</a>
+    </div>
+  </section>
+=== skrip
+  const HURUF = ["ka", "ga", "nga", "pa", "ba", "ma", "ta", "da", "na", "fa", "ca", "ja", "nya", "ya", "ra", "la", "wa", "sa", "ha", "a"];
+  kit.huruf(document.getElementById('kenal'), HURUF, { mode: 'kenal' });
+  kit.huruf(document.getElementById('cari'), ["ka", "ga", "nga", "pa", "ba", "ma", "ta", "da", "na", "fa", "ca", "ja", "nya", "ya", "ra", "la", "wa", "sa", "ha", "a"], { mode: 'cari' });
+  kit.kata(document.getElementById('baca'), ["mata", "nama", "sawa", "lada", "raja", "kata", "saya", "bawa", "dana"],
+    { ubah: kit.ubahPola(/(?:ng|ny|[kgptdbmncjyrlwsfh])(?=a)/, ["k", "g", "ng", "p", "b", "m", "t", "d", "n", "f", "c", "j", "ny", "y", "r", "l", "w", "s", "h"], w => w) });

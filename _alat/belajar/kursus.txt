@@ -1,0 +1,22 @@
+slug: bima
+nama: Bima
+sebut: aksara Bima
+lang: bhp-Bugi
+menu_anchor: semboyan
+menu_nama: Mbojo
+kredit: Aksara Bima ditampilkan dengan font <a href="NAIK/fonts/SangajiKai-Regular.ttf">Sangaji Kai</a>, turunan font Bima Baru karya Ridwan Maulana (SIL Open Font License 1.1), dengan kode Unicode Bugis.
+kicker: mbojo
+kicker_pelajaran: ka ga nga
+h1: Belajar aksara <i>Bima</i>
+lead: Aksara Mbojo dari Dana Mbojo, tanah Bima dan Dompu. Dari mengenal <i>ka ga nga</i> sampai membaca <i>Maja Labo Dahu</i>.
+judul: Belajar Aksara Bima (Aksara Mbojo) dari Dasar: Huruf, Tanda Vokal, dan Latihan Gratis
+deskripsi: Belajar membaca dan menulis aksara Bima (aksara Mbojo) dari dasar: huruf dasar, tanda vokal, tanda pemati, huruf sengau mpa, nta, nca, sampai membaca Maja Labo Dahu dan Nggahi Rawi Pahu. {N} pelajaran gratis dengan contoh dan latihan interaktif.
+og_desk: Pelajaran gratis aksara Bima (aksara Mbojo) dengan contoh dan latihan interaktif.
+kursus_desk: Pelajaran gratis membaca dan menulis aksara Bima: huruf dasar, tanda vokal, tanda pemati, huruf sengau mpa, nta, nca, mb, nd, ngg yang ditulis dengan huruf biasa, sampai membaca semboyan Bima dan Dompu, dengan latihan interaktif.
+=== isi
+    <p><b>Aksara Bima</b> atau <b>aksara Mbojo</b> dipakai untuk menulis bahasa Bima (<i>nggahi Mbojo</i>), bahasa orang Bima dan Dompu di Pulau Sumbawa bagian timur, Nusa Tenggara Barat. Aksara ini berkerabat dekat dengan aksara <a href="../../lontara/">Lontara</a>. Sampai abad ke-20 aksara Bima dipakai di lingkungan Kesultanan Bima untuk silsilah, catatan kerajaan, dan kitab agama. Sekarang aksara ini diajarkan sebagai muatan lokal.</p>
+    <p>Aksara Bima bersifat <b>silabis</b>: setiap huruf dasarnya sudah berbunyi <i>a</i>. Bunyi lain dibentuk dengan <b>tanda vokal</b>, dan konsonan mati diberi <b>tanda pemati</b>.</p>
+    <div class="catatan">
+      <p><b>Tentang ejaan.</b> Bahasa Bima tidak punya e pepet, jadi <i>e</i> dan <i>é</i> ditulis dengan tanda yang sama.</p>
+      <p><b>Tentang font.</b> Aksara Bima belum ada di Unicode, jadi situs ini memakai kode Unicode Bugis. Font Sangaji Kai menampilkan kode itu dengan bentuk huruf Bima. Di tempat lain, teks yang disalin tampil sebagai aksara Lontara. Bentuk huruf Bima juga beragam antarnaskah; bentuk di sini adalah salah satu versi.</p>
+    </div>
